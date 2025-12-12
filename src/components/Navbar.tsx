@@ -77,15 +77,15 @@ const Navbar = () => {
                   <g
                     fill="none"
                     stroke="currentColor"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    stroke-width="2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth="2"
                   >
                     <path
                       fill="currentColor"
-                      fill-opacity="0"
-                      stroke-dasharray="20"
-                      stroke-dashoffset="20"
+                      fillOpacity="0"
+                      strokeDasharray="20"
+                      strokeDashoffset="20"
                       d="M12 4h2v6h2.5l-4.5 4.5M12 4h-2v6h-2.5l4.5 4.5"
                     >
                       <animate
@@ -110,8 +110,8 @@ const Navbar = () => {
                       />
                     </path>
                     <path
-                      stroke-dasharray="14"
-                      stroke-dashoffset="14"
+                      strokeDasharray="14"
+                      strokeDashoffset="14"
                       d="M6 19h12"
                     >
                       <animate
@@ -123,7 +123,7 @@ const Navbar = () => {
                       />
                     </path>
                   </g>
-                </svg>
+                </svg>            
           </a>
           <Link
             className="hidden sm:inline-flex items-center gap-2 rounded-full border border-white/20 px-3 py-2 text-xs font-semibold text-white transition hover:bg-white/10 sm:px-4 sm:text-sm"
