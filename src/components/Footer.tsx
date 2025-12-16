@@ -29,7 +29,7 @@ const Footer = () => {
           <div className="flex flex-col gap-3 sm:flex-row mt-6">
             <a
               href="https://wa.me/+923140074676"
-              className="inline-flex items-center justify-center rounded-full bg-emerald-500 px-6 py-3 text-base font-semibold text-white shadow-lg shadow-emerald-500/40 transition hover:-translate-y-0.5 hover:shadow-xl hover:shadow-emerald-500/50"
+              className="inline-flex items-center justify-center rounded-full bg-green-500 px-6 py-3 text-base font-semibold text-white shadow-lg shadow-emerald-500/40 transition hover:-translate-y-0.5 hover:shadow-xl hover:shadow-emerald-500/50"
             >
               Chat on WhatsApp
             </a>

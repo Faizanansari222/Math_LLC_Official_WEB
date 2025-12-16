@@ -2,7 +2,7 @@ import Link from 'next/link';
 
 const Hero = () => {
   return (
-    <div id="home" className="pt-28">
+    <div id="home" className="pt-[3rem]">
       <header className="flex flex-col gap-10 rounded-3xl border border-white/10 bg-white/5 p-10 shadow-2xl shadow-cyan-500/10 backdrop-blur">
         <div className="flex flex-col gap-6 lg:flex-row lg:items-start lg:justify-between">
           <div className="max-w-3xl space-y-4">
@@ -18,7 +18,7 @@ const Hero = () => {
             </p>
             <div className="flex flex-col gap-4 sm:flex-row">
               <Link
-                className="inline-flex items-center justify-center rounded-full bg-cyan-400 px-6 py-3 text-base font-semibold text-slate-900 shadow-lg shadow-cyan-400/40 transition hover:-translate-y-0.5 hover:shadow-xl hover:shadow-cyan-400/50"
+                className="inline-flex items-center justify-center rounded-full bg-cyan-400 px-6 py-3 text-base font-semibold text-white shadow-lg shadow-cyan-400/40 transition hover:-translate-y-0.5 hover:shadow-xl hover:shadow-cyan-400/50"
                 href="#contact"
               >
                 Book a consultation
@@ -53,9 +53,9 @@ const Hero = () => {
         <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
           {[
             { value: "10+ yrs", label: "Financial & US tax expertise" },
+            { value: "1K+", label: "Trusted Clinets" },
+            { value: "900+", label: "Finish Project" },
             { value: "24/7", label: "Responsive support" },
-            { value: "One-window", label: "Bookkeeping • Payroll • Tax" },
-            { value: "CFO-grade", label: "Reporting & forecasting" },
           ].map((stat) => (
             <div
               key={stat.label}
