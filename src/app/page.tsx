@@ -5,6 +5,7 @@ import Testimonials from "@/components/Testimonials";
 import Footer from "@/components/Footer";
 import Industries from "@/components/Industries";
 import Process from "@/components/Process";
+import LogoCarousel from "@/components/LogoCarousel";
 
 export default function Home() {
   return (
@@ -18,6 +19,7 @@ export default function Home() {
         <Process />
       </section>
 
+<LogoCarousel/>
       <Testimonials />
       <Footer />
     </div>

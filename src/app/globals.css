@@ -7,6 +7,18 @@
   --background-start-rgb: 15, 23, 42; /* slate-900 */
   --background-end-rgb: 15, 23, 42;
 }
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-scroll {
+  animation: scroll 20s linear infinite;
+}
 html{
   scroll-behavior: smooth;
 };
@@ -19,8 +31,8 @@ body {
 body::before {
   content: "";
   position: absolute;
-  top: 100px;
-  left: 100px;
+  /* top: 0px; */
+  /* left: 100px; */
   width: 1000px;
   height: 2000px;
   background: radial-gradient(circle, rgba(15, 159, 255, 0.35), transparent 50%);
@@ -33,7 +45,7 @@ body::after {
   content: "";
   position: absolute;
   bottom: 100px;
-  right: 100px;
+  right: 0px;
   width: 2000px;
   height: 2000px;
   background: radial-gradient(circle, rgba(239,68,68,0.35), transparent 50%);
